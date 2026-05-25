@@ -22,7 +22,7 @@ Threat Hunting & Detection Engineering focused on SIEM and Linux.
 - MITRE ATT&CK
 - SIEM
 - SOC Operations
-- WitNess
+- NetWitness
 - Securonix
 
 ### Infrastructure
